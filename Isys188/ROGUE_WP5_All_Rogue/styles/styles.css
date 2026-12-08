@@ -1,0 +1,118 @@
+/* Whole webpage */
+        body {
+            background-color: whitesmoke;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        /* Main store title */
+        .store-title {
+            color: red;
+            background-color: black;
+            text-align: center;
+            font-size: 40px;
+            padding: 25px;
+            margin: 0;
+        }
+
+        /* Sale message */
+        .sale-box {
+            border: 3px solid black;
+            padding: 15px;
+            background-color: lightcoral;
+            color: black;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        /* Main heading */
+        .main-heading {
+            text-align: center;
+            color: red;
+            font-size: 28px;
+        }
+
+        /* Navigation bar */
+        nav {
+            background-color: red;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: black;
+        }
+
+        /* Page sections */
+        section {
+            background-color: white;
+            border: 2px solid red;
+            padding: 25px;
+            margin: 25px;
+        }
+
+        /* Headings */
+        h2 {
+            color: red;
+        }
+
+        h3 {
+            color: red;
+        }
+
+        /* Paragraphs */
+        p {
+            font-size: 17px;
+            line-height: 1.5;
+        }
+
+        /* Shop button */
+        button {
+            background-color: red;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: black;
+        }
+
+        /* Footer */
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+/* WP5: reusable layout and accessibility improvements */
+* { box-sizing: border-box; }
+body { color: #171717; line-height: 1.6; }
+.site-header { background: #fff; }
+.store-title { font-size: clamp(1.8rem, 5vw, 2.5rem); }
+.sale-box { margin: 0; border-left: 0; border-right: 0; background-color: #ffe2e2; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+nav a { display: inline-block; padding: 7px 10px; margin: 0; font-weight: bold; }
+nav a:hover, nav a:focus-visible { color: #fff; background: #650000; text-decoration: underline; }
+a:focus-visible { outline: 3px solid #111; outline-offset: 3px; }
+main { width: 92%; max-width: 1100px; margin: 30px auto; }
+section { margin: 22px 0; border-radius: 8px; box-shadow: 0 2px 9px #00000012; }
+.shop-button { display: inline-block; background: #b00000; color: white; padding: 12px 20px; text-decoration: none; border-radius: 4px; font-weight: bold; }
+.shop-button:hover, .shop-button:focus-visible { background: #111; color: white; text-decoration: underline; }
+footer { margin-top: 35px; }
+@media (max-width: 600px) {
+  main { width: 94%; }
+  section { padding: 18px; }
+  nav a { font-size: 16px; }
+}
+
